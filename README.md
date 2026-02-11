@@ -1,6 +1,6 @@
-# Go Inventory API – Week 5 Assignment
+# Go Inventory API 
 
-## Assignment 5.1 – DB Integration & Clean Architecture
+##  DB Integration & Clean Architecture
 
 This project is a REST API built using:
 
