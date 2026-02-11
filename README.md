@@ -35,4 +35,4 @@ go run cmd/server/main.go
 Server runs on **http://localhost:8080**
 STEP 5 — Stage and commit files
 git add .
-git commit -m "Week 5 Assignment 5.1 - Go Inventory Clean Architecture API"
+git commit -m "initial commit"
